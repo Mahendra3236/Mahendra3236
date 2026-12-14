@@ -16,7 +16,7 @@
 
 <img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" alt="Developer at work" />
 
-- 🇳🇵 From **Kapilvastu, Nepal**, now studying in **Vilnius, Lithuania**
+- 🇳🇵 From **Kapilvastu, Nepal**
 - 🎓 Bachelor in **Computer Games and Animation** at SMK College of Applied Sciences
 - 🕹️ **Indie game developer**: Python, GDScript, HTML5 Canvas
 - 🎮 Currently levelling up in **Godot 4 / GDScript** and **C# for Unity**
