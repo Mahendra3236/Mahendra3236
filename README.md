@@ -42,6 +42,14 @@
   <img src="https://skillicons.dev/icons?i=godot,unity,blender,git,github,vscode" />
 </p>
 
+**My skill level**
+
+```text
+Python      █████████████████░░░  85%
+JavaScript  ██████████░░░░░░░░░░  50%
+C++         ██████░░░░░░░░░░░░░░  30%
+```
+
 ---
 
 ### 🌟 Featured projects
@@ -64,7 +72,6 @@
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Mahendra3236&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e5ff&icon_color=ff4fd8&text_color=c9d1d9" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Mahendra3236&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=00e5ff&text_color=c9d1d9" />
 
 <img src="https://streak-stats.demolab.com?user=Mahendra3236&theme=tokyonight&hide_border=true&background=0d1117&ring=ff4fd8&fire=ff4fd8&currStreakLabel=00e5ff" />
 
