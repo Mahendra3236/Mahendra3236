@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff4fd8,100:00e5ff&height=180&section=header&text=Hi,%20I'm%20Mahendra&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38" width="100%" />
 
 <a href="https://github.com/Mahendra3236">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=600&lines=Animator+%F0%9F%8E%AC;Indie+Game+Developer+%F0%9F%95%B9%EF%B8%8F;Godot+%7C+Unity+%7C+Blender;Tinkering+with+ESP32+%26+IoT+%F0%9F%94%8C;Building+products+from+Nepal+to+Europe+%F0%9F%8C%8D" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&center=true&vCenter=true&width=760&lines=Animator+%F0%9F%8E%AC;Indie+Game+Developer+%F0%9F%95%B9%EF%B8%8F;Godot+%7C+Unity+%7C+Blender;Tinkering+with+ESP32+%26+IoT+%F0%9F%94%8C;Building+Product+from+Nepal+to+all+over+the+world+%F0%9F%8C%8D" alt="Typing SVG" />
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=Mahendra3236&color=ff4fd8&style=flat-square&label=Profile+views" />
