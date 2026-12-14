@@ -18,7 +18,7 @@
 
 - 🇳🇵 From **Kapilvastu, Nepal**, now studying in **Vilnius, Lithuania**
 - 🎓 Bachelor in **Computer Games and Animation** at SMK College of Applied Sciences
-- ⚛️ Background in **frontend web development**: JavaScript, React, HTML5 Canvas
+- 🕹️ **Indie game developer**: Python, GDScript, HTML5 Canvas
 - 🎮 Currently levelling up in **Godot 4 / GDScript** and **C# for Unity**
 - 🎬 Making a short animated film, ***The Last Dream***, in **Blender**
 - 🔌 Self-taught tinkerer with **ESP32, Arduino and IoT** hardware
